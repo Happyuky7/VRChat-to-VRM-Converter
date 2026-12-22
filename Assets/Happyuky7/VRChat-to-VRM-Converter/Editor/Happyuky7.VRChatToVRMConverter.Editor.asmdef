@@ -1,0 +1,26 @@
+{
+    "name": "Happyuky7.VRChatToVRMConverter.Editor",
+    "rootNamespace": "Happyuky7.VRChatToVRMConverter.Editor",
+    "references": [
+        "VRC.SDK3A",
+        "VRC.SDKBase",
+        "nadena.dev.ndmf",
+        "VRM",
+        "UniVRM.Editor",
+        "MToon",
+        "UniGLTF",
+        "UniHumanoid",
+        "Esperecyan.Unity.VRMConverterForVRChat.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
